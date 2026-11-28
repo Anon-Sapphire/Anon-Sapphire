@@ -13,8 +13,11 @@
 
 ### 👋 About
 
-I maintain the **LineageOS device tree for the Redmi Note 13 4G** (`sapphire`).
-My focus is simple: a phone that feels **smooth**, stays **stable** and lasts on a charge, with every change tested on real hardware.
+It started with one question: *why does my phone stutter when the hardware should be enough?*
+Chasing that answer pulled me from tweaking settings into reading logcat, then kernel logs, then the device tree itself.
+
+Today I maintain the **LineageOS device tree for the Redmi Note 13 4G** (`sapphire`). I'm self-taught and still learning every day, but I have one rule:
+**nothing ships until it's measured and tested on a real phone.** My goal is a `sapphire` that feels **smooth**, stays **stable** and lasts on a charge.
 
 - ⚡ Power & performance: libperfmgr power HAL, ADPF frame boosting
 - 👆 Fingerprint: reworked under-display fingerprint handling
