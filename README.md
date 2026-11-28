@@ -18,11 +18,6 @@ Chasing that answer pulled me from tweaking settings into reading logcat, then k
 
 Today I maintain the **LineageOS device tree for the Redmi Note 13 4G** (`sapphire`). I'm self-taught and still learning every day, but I have one rule:
 **nothing ships until it's measured and tested on a real phone.** My goal is a `sapphire` that feels **smooth**, stays **stable** and lasts on a charge.
-
-- ⚡ Power & performance: libperfmgr power HAL, ADPF frame boosting
-- 👆 Fingerprint: reworked under-display fingerprint handling
-- 🧹 Stability: clean tree, quiet SELinux, no dead config
-
 ### 🧰 Toolbox
 
 <p align="left">
