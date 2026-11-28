@@ -29,11 +29,11 @@ Today I'm the **device tree maintainer for the Redmi Note 13 4G** (`sapphire`). 
 
 <div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Anon-Sapphire&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anon-Sapphire&layout=compact&hide_border=true&theme=tokyonight" />
+  <img height="160" src="https://streak-stats.demolab.com?user=Anon-Sapphire&theme=tokyonight&hide_border=true" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anon-Sapphire&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://ghchart.rshah.org/3B82F6/Anon-Sapphire" width="100%" alt="Contribution chart" />
 </div>
 
 <!-- Footer -->
