@@ -16,7 +16,7 @@
 It started with one question: *why does my phone stutter when the hardware should be enough?*
 Chasing that answer pulled me from tweaking settings into reading logcat, then kernel logs, then the device tree itself.
 
-Today I maintain the **LineageOS device tree for the Redmi Note 13 4G** (`sapphire`). I'm self-taught and still learning every day, but I have one rule:
+Today I'm the **device tree maintainer for the Redmi Note 13 4G** (`sapphire`). I'm self-taught and still learning every day, but I have one rule:
 **nothing ships until it's measured and tested on a real phone.** My goal is a `sapphire` that feels **smooth**, stays **stable** and lasts on a charge.
 
 ### 🧰 Toolbox
